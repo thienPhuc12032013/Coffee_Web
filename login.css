@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#efefef;
+}
+
+.container{
+    width:1000px;
+    height:600px;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.2)
+    ),
+    url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2000&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.login-box{
+    width:450px;
+    padding:30px;
+
+    background:rgba(0,0,0,0.75);
+
+    border-radius:8px;
+}
+
+.login-box h1{
+    color:white;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.login-box h2{
+    text-align:center;
+    color:#9a2f2f;
+    margin-bottom:20px;
+}
+
+.input-group{
+    display:flex;
+    align-items:center;
+
+    background:#202533;
+
+    margin-bottom:15px;
+}
+
+.input-group i{
+    width:45px;
+    text-align:center;
+    color:#999;
+}
+
+.input-group input{
+    flex:1;
+    padding:12px;
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:12px;
+
+    border:none;
+
+    background:#b44f3d;
+    color:white;
+
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#963e2f;
+}
+
+p{
+    text-align:center;
+    color:white;
+    margin-top:15px;
+}
+
+a{
+    color:#4f86ff;
+}
